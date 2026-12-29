@@ -31,7 +31,11 @@
     "used": true,
     "user": "Pussy",
     "username": "Pussy",
-    "lastSeen": 1798580001
+    "launches": {
+      "Counter-Strike 2": 1
+    },
+    "lastSeen": 1798580041,
+    "lastGame": "Counter-Strike 2"
   },
   "hiddenGames": [
     "Valorant",
