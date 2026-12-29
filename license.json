@@ -13,6 +13,20 @@
     "user": "Robica",
     "username": "Robica"
   },
+  "2": {
+    "admin": false,
+    "blacklist": false,
+    "createdAt": "2026-07-05T16:17:42.033Z",
+    "creator": "",
+    "expiresAt": "2036-07-02T16:17:42.033Z",
+    "hwid": null,
+    "id": "2",
+    "password": "",
+    "paused": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "hiddenGames": [
     "Valorant",
     "Apex Legends",
