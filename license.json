@@ -8,15 +8,15 @@
     "hwid": "fdb2f2feb39168dddd2c796091d75b38bdf76e48609499f59a39d38b6d569df5",
     "id": "1",
     "lastGame": "Counter-Strike 2",
-    "lastSeen": 1798579459,
-    "launches": {
-      "Counter-Strike 2": 2
-    },
+    "lastSeen": 1798579729,
     "password": "sefu",
     "paused": false,
     "used": true,
     "user": "Robica",
-    "username": "Robica"
+    "username": "Robica",
+    "launches": {
+      "Counter-Strike 2": 2
+    }
   },
   "2": {
     "admin": false,
